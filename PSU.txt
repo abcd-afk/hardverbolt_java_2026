@@ -1,0 +1,20 @@
+Corsair RM750x;35000;47000;Corsair;14;750;80 Plus Gold  
+Seasonic Focus GX-650;30000;42000;Seasonic;10;650;80 Plus Gold  
+Be Quiet! Pure Power 11 500W;22000;30000;Be Quiet!;20;500;80 Plus Bronze  
+Cooler Master MWE 850;38000;52000;Cooler Master;6;850;80 Plus Gold  
+EVGA 600 BR;18000;24000;EVGA;25;600;80 Plus Bronze  
+Corsair SF600;30000;42000;Corsair;5;600;80 Plus Gold  
+Seasonic Prime TX-1000;90000;120000;Seasonic;2;1000;80 Plus Titanium  
+Thermaltake Smart 500W;16000;22000;Thermaltake;30;500;80 Plus  
+NZXT C650;32000;43000;NZXT;8;650;80 Plus Gold  
+Cooler Master V850;45000;60000;Cooler Master;4;850;80 Plus Gold  
+Antec Earthwatts 550W;19000;26000;Antec;18;550;80 Plus Bronze  
+FSP Hydro PTM 750W;42000;56000;FSP;6;750;80 Plus Platinum  
+SilverStone Strider 650W;34000;46000;SilverStone;7;650;80 Plus Gold  
+Corsair CX450;15000;20000;Corsair;40;450;80 Plus Bronze  
+Seasonic S12III 500W;17000;23000;Seasonic;22;500;80 Plus Bronze  
+EVGA SuperNOVA 850 G5;48000;64000;EVGA;3;850;80 Plus Gold  
+Be Quiet! Straight Power 11 750W;42000;56000;Be Quiet!;5;750;80 Plus Gold  
+Thermaltake Toughpower 1000W;70000;92000;Thermaltake;2;1000;80 Plus Platinum  
+Corsair HX1200;120000;150000;Corsair;1;1200;80 Plus Platinum  
+Cooler Master MasterWatt 650;28000;37000;Cooler Master;12;650;80 Plus Bronze

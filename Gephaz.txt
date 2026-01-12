@@ -1,0 +1,20 @@
+Corsair 4000D;35000;47000;Corsair;13;ATX;50x25x45;7
+Fractal Meshify C;38000;50000;Fractal;8;ATX;48x23x44;7
+Cooler Master NR600;28000;36000;Cooler Master;12;ATX;49x24x44;7
+Phanteks Eclipse P400A;30000;40000;Phanteks;14;ATX;48x23x41;7
+Lian Li Lancool II;45000;58000;Lian Li;3;ATX;50x24x46;8
+NZXT H510;30000;42000;NZXT;11;ATX;47x22x43;7
+be quiet! Pure Base 500DX;38000;52000;Be Quiet!;7;ATX;46x23x45;7
+Corsair 275R Airflow;32000;42000;Corsair;11;ATX;44x21x40;7
+Cooler Master TD500 Mesh;36000;48000;Cooler Master;5;ATX;47x23x45;8
+Fractal Define 7;55000;72000;Fractal;5;ATX;54x24x47;8
+Thermaltake S300;24000;32000;Thermaltake;15;Micro-ATX;43x20x40;7
+NZXT H210;26000;34000;NZXT;10;Mini-ITX;37x18x33;6
+Cooler Master NR200;25000;33000;Cooler Master;9;Mini-ITX;37x18x29;6
+Fractal Node 202;20000;26000;Fractal;18;Mini-ITX;38x8x33;6
+Phanteks Evolv X;90000;115000;Phanteks;2;ATX;55x26x50;9
+Lian Li PC-O11;60000;78000;Lian Li;4;ATX;45x27x45;8
+SilverStone RL06;27000;35000;SilverStone;9;ATX;46x21x42;7
+Corsair iCUE 4000X;42000;56000;Corsair;6;ATX;45x21x44;7
+Fractal Meshify 2;65000;82000;Fractal;4;ATX;52x24x47;8
+Cooler Master H500;40000;52000;Cooler Master;6;ATX;50x23x47;8
